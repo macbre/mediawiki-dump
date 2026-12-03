@@ -36,7 +36,7 @@ setup(
     extras_require={
         "dev": [
             "black==26.10.0",
-            "pylint==4.1.4",
+            "pylint==4.1.5",
             "pytest==9.2.0",
             "pytest-cov==7.1.0",
             "responses==0.26.3",
